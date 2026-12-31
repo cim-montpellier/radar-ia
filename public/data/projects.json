@@ -1,0 +1,1701 @@
+[
+  {
+    "id": "01",
+    "slug": "world-of-oldcraft-broken-sky",
+    "title": "World of Oldcraft: The Broken Sky",
+    "creator": "witnesstodark",
+    "category": "games-action",
+    "primaryModel": "Multi-modèles",
+    "stack": [
+      "Claude Fable 5.2",
+      "GPT-6.3 Astra",
+      "UE 5.9",
+      "Blender",
+      "Tripo"
+    ],
+    "url": "https://github.com/witnesstodark/broken-sky",
+    "urlType": "github",
+    "repoUrl": "https://github.com/witnesstodark/broken-sky",
+    "sourcePlatform": "GitHub",
+    "imageUrl": "https://opengraph.githubassets.com/1/witnesstodark/broken-sky",
+    "tags": [
+      "open-source",
+      "playable",
+      "prompt-public"
+    ],
+    "metric": "MMORPG · 49,5 Mrd tok",
+    "score": 96,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 97,
+      "originality": 96,
+      "utility": 93,
+      "proof": 98,
+      "momentum": 96
+    },
+    "publishedAt": "2026-12-31T04:10:00Z",
+    "isNew48h": true,
+    "shortDescription": "MMORPG complet assemblé sous Unreal Engine 5.9 avec pipeline Blender et Tripo. Architecture et prompts entièrement ouverts sur GitHub.",
+    "shortDescriptionEn": "Full MMORPG built in Unreal Engine 5.9 with a Blender and Tripo pipeline. Architecture and prompts are open-sourced on GitHub."
+  },
+  {
+    "id": "02",
+    "slug": "exploring-manhattan-in-3d",
+    "title": "Exploring Manhattan in 3D",
+    "creator": "@anmoltukrel",
+    "category": "worlds-3d",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "100+ agents",
+      "Three.js",
+      "Citi Bike QA"
+    ],
+    "url": "https://x.com/anmoltukrel/status/2135147978532737435",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "670 stations · <20s load",
+    "score": 96,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 98,
+      "originality": 97,
+      "utility": 92,
+      "proof": 95,
+      "momentum": 98
+    },
+    "publishedAt": "2026-12-30T22:00:00Z",
+    "isNew48h": true,
+    "shortDescription": "Manhattan navigable en 3D généré par plus de 100 agents parallèles. Inclut 670 stations Citi Bike et charge en moins de 20 secondes.",
+    "shortDescriptionEn": "Navigable 3D Manhattan orchestrated by 100+ parallel agents. Includes 670 Citi Bike stations and loads in under 20 seconds."
+  },
+  {
+    "id": "03",
+    "slug": "trustmrr",
+    "title": "TrustMRR",
+    "creator": "Marc Lou",
+    "category": "business-saas",
+    "primaryModel": "Multi-modèles",
+    "stack": [
+      "Cursor",
+      "Next.js",
+      "Stripe API"
+    ],
+    "url": "https://trustmrr.com",
+    "urlType": "app",
+    "sourcePlatform": "TrustMRR / Web",
+    "imageUrl": null,
+    "tags": [
+      "revenue-verified"
+    ],
+    "metric": "330 K$ en 9 mois",
+    "score": 97,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 95,
+      "originality": 94,
+      "utility": 99,
+      "proof": 100,
+      "momentum": 97
+    },
+    "publishedAt": "2026-04-01T10:00:00Z",
+    "isNew48h": false,
+    "metrics": {
+      "revenueNote": "Revenus Stripe vérifiés publiquement sur trustmrr.com (9 mois)"
+    },
+    "shortDescription": "Annuaire public certifiant les revenus SaaS via connexion directe Stripe. Référence communautaire ayant dépassé 330 K$ en 9 mois.",
+    "shortDescriptionEn": "Public ledger verifying indie SaaS revenue directly through Stripe API. Community benchmark reaching $330K in 9 months."
+  },
+  {
+    "id": "04",
+    "slug": "ruhrside-ville-natale-3d",
+    "title": "Ruhrside — Ville natale 3D",
+    "creator": "@felixrieseberg",
+    "category": "worlds-3d",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "OpenStreetMap"
+    ],
+    "url": "https://ruhrside.com",
+    "urlType": "live-demo",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable",
+      "free"
+    ],
+    "metric": "Monde ouvert jouable",
+    "score": 95,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 96,
+      "originality": 95,
+      "utility": 91,
+      "proof": 97,
+      "momentum": 96
+    },
+    "publishedAt": "2026-12-30T14:20:00Z",
+    "isNew48h": true,
+    "shortDescription": "Reconstruction fidèle d'un quartier allemand à partir d'OpenStreetMap. Monde ouvert fluide, gratuit et immédiatement jouable dans le navigateur.",
+    "shortDescriptionEn": "Faithful 3D reconstruction of a German hometown from OpenStreetMap data. Smooth, free open world playable directly in the browser."
+  },
+  {
+    "id": "05",
+    "slug": "7-7-mb-driving-game",
+    "title": "A 7.7 MB Driving Game",
+    "creator": "@LexnLin",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "InstancedMesh"
+    ],
+    "url": "https://x.com/LexnLin/status/2135779173344194869",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "7,7 Mo · 41K plantes",
+    "score": 94,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 96,
+      "originality": 93,
+      "utility": 89,
+      "proof": 94,
+      "momentum": 96
+    },
+    "publishedAt": "2026-12-29T19:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Jeu de conduite rapide exploitant InstancedMesh pour rendre 41 000 plantes. Le tout tient dans un bundle web de seulement 7,7 Mo.",
+    "shortDescriptionEn": "Fast browser driving game leveraging InstancedMesh to render 41,000 plants. Packed inside a crisp 7.7 MB web payload."
+  },
+  {
+    "id": "06",
+    "slug": "little-wing-hendrix-tab",
+    "title": "Little Wing (Hendrix) — Tab note à note",
+    "creator": "@gakonst",
+    "category": "cinema-audio",
+    "primaryModel": "GPT-6.3 Astra",
+    "stack": [
+      "Audio/Vidéo natif"
+    ],
+    "url": "https://gpt63-astra-cases.netlify.app",
+    "urlType": "live-demo",
+    "sourcePlatform": "GitHub",
+    "imageUrl": null,
+    "tags": [
+      "prompt-public"
+    ],
+    "metric": "1,5M vues · 1 prompt",
+    "score": 94,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 95,
+      "originality": 97,
+      "utility": 91,
+      "proof": 95,
+      "momentum": 94
+    },
+    "publishedAt": "2026-12-29T16:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Transcription note à note et tablature synchronisée de Little Wing en un seul prompt. Démo virale dépassant 1,5 million de vues.",
+    "shortDescriptionEn": "Note-for-note transcription and synced guitar tablature for Little Wing from a single prompt. Viral demo with over 1.5M views."
+  },
+  {
+    "id": "07",
+    "slug": "flying-racing-car-threejs-skills",
+    "title": "Flying Racing Car & 14 Skills Three.js",
+    "creator": "@marginsystems",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Claude Code",
+      "Three.js",
+      "WebGPU"
+    ],
+    "url": "https://github.com/marginsystems/threejs-game-rendering",
+    "urlType": "github",
+    "repoUrl": "https://github.com/marginsystems/threejs-game-rendering",
+    "sourcePlatform": "GitHub",
+    "imageUrl": "https://opengraph.githubassets.com/1/marginsystems/threejs-game-rendering",
+    "tags": [
+      "open-source",
+      "playable",
+      "prompt-public"
+    ],
+    "metric": "14 skills open-source",
+    "score": 93,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 94,
+      "originality": 92,
+      "utility": 96,
+      "proof": 93,
+      "momentum": 91
+    },
+    "publishedAt": "2026-12-29T11:30:00Z",
+    "isNew48h": false,
+    "shortDescription": "Démo de course aérienne accompagnée de 14 skills réutilisables pour Claude Code. Couvre l'éclairage, les shaders et le rendu WebGPU.",
+    "shortDescriptionEn": "Flying racing car showcase paired with 14 reusable Claude Code skills. Covers lighting, shaders, and WebGPU rendering techniques."
+  },
+  {
+    "id": "08",
+    "slug": "snowbody-snowboard-webcam",
+    "title": "Snowbody (Snowboard Webcam)",
+    "creator": "@maxleiter",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Claude Artifact",
+      "Vision webcam"
+    ],
+    "url": "https://x.com/ClaudeDevs/status/2135482570972250416",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable",
+      "free"
+    ],
+    "metric": "Contrôle corporel live",
+    "score": 92,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 91,
+      "originality": 97,
+      "utility": 86,
+      "proof": 92,
+      "momentum": 94
+    },
+    "publishedAt": "2026-12-28T21:15:00Z",
+    "isNew48h": false,
+    "shortDescription": "Jeu de snowboard contrôlé par inclinaison du buste devant la webcam. Fonctionne directement en temps réel sans capteur externe.",
+    "shortDescriptionEn": "Webcam-controlled snowboard game driven by live body-lean tracking. Runs straight in the browser with no external hardware."
+  },
+  {
+    "id": "09",
+    "slug": "slopwater",
+    "title": "Slopwater (Opus 5.6 & Astra 6.3)",
+    "creator": "@theo",
+    "category": "games-action",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "WebGL2",
+      "Unreal Engine",
+      "Multi-agent QA"
+    ],
+    "url": "https://x.com/theo/status/2135100311656366451",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "26 merveilles · 4j build",
+    "score": 92,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 93,
+      "originality": 94,
+      "utility": 87,
+      "proof": 91,
+      "momentum": 95
+    },
+    "publishedAt": "2026-12-28T17:40:00Z",
+    "isNew48h": false,
+    "shortDescription": "Monde d'exploration nautique regroupant 26 monuments façonnés en quatre jours. Valide la synergie entre QA multi-agents et rendu WebGL2.",
+    "shortDescriptionEn": "Nautical exploration world featuring 26 handcrafted landmarks built in four days. Demonstrates multi-agent QA paired with WebGL2 rendering."
+  },
+  {
+    "id": "10",
+    "slug": "antigravity-diagonal-swarm",
+    "title": "antigravity-diagonal (Swarm Gemini 4)",
+    "creator": "CMZN-Consulting",
+    "category": "dev-agents-cyber",
+    "primaryModel": "Gemini 4 Neon",
+    "stack": [
+      "Gemini 4 Hydrogen",
+      "Carbon",
+      "Antigravity"
+    ],
+    "url": "https://github.com/CMZN-Consulting/antigravity-diagonal",
+    "urlType": "github",
+    "repoUrl": "https://github.com/CMZN-Consulting/antigravity-diagonal",
+    "sourcePlatform": "GitHub",
+    "imageUrl": "https://opengraph.githubassets.com/1/CMZN-Consulting/antigravity-diagonal",
+    "tags": [
+      "open-source"
+    ],
+    "metric": "3 modèles orchestrés",
+    "score": 91,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 90,
+      "originality": 91,
+      "utility": 95,
+      "proof": 90,
+      "momentum": 91
+    },
+    "publishedAt": "2026-12-28T12:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Patron d'essaim combinant Gemini 4 Neon, Hydrogen et Carbon dans Antigravity. Routage automatique entre raisonnement profond et exécution rapide.",
+    "shortDescriptionEn": "Swarm orchestration blueprint pairing Gemini 4 Neon, Hydrogen, and Carbon in Antigravity. Routes tasks between deep reasoning and fast execution."
+  },
+  {
+    "id": "11",
+    "slug": "arrakeen-sandworms-multi",
+    "title": "Arrakeen (Vers des sables multi)",
+    "creator": "@deni_ersht",
+    "category": "games-action",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Multijoueur",
+      "Chat vocal"
+    ],
+    "url": "https://x.com/deni_ersht/status/2136470370395791558",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "2 jours · débutant",
+    "score": 91,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 89,
+      "originality": 94,
+      "utility": 86,
+      "proof": 91,
+      "momentum": 95
+    },
+    "publishedAt": "2026-12-28T09:15:00Z",
+    "isNew48h": false,
+    "shortDescription": "Jeu de survie multijoueur avec vers des sables et chat vocal intégré. Conçu en deux jours par un créateur débutant en programmation.",
+    "shortDescriptionEn": "Multiplayer desert survival game featuring giant sandworms and live voice chat. Built in two days by a first-time developer."
+  },
+  {
+    "id": "12",
+    "slug": "fall-up-racing-into-the-sky",
+    "title": "Fall Up (Racing Into the Sky)",
+    "creator": "@mkeremturhan",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "Audio dynamique"
+    ],
+    "url": "https://x.com/mkeremturhan/status/2135870933550207080",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "5 h build · monde inversé",
+    "score": 90,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 91,
+      "originality": 95,
+      "utility": 84,
+      "proof": 89,
+      "momentum": 92
+    },
+    "publishedAt": "2026-12-27T20:10:00Z",
+    "isNew48h": false,
+    "shortDescription": "Course verticale sur circuits inversés avec ambiance sonore synthétisée dynamiquement. Prototypé et poli en cinq heures dans Three.js.",
+    "shortDescriptionEn": "Vertical racing experience across inverted sky tracks with reactive audio. Prototyped and polished in five hours using Three.js."
+  },
+  {
+    "id": "13",
+    "slug": "deepseek-v4-1-flash-1214",
+    "title": "DeepSeek-V4.1-Flash-1214 (763B MIT)",
+    "creator": "DeepSeek AI",
+    "category": "dev-agents-cyber",
+    "primaryModel": "DeepSeek-V4.1-Flash",
+    "stack": [
+      "Open-Weight MIT",
+      "MoE",
+      "Computer Use"
+    ],
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "urlType": "download",
+    "sourcePlatform": "Hugging Face",
+    "imageUrl": null,
+    "tags": [
+      "open-source",
+      "local-model",
+      "free"
+    ],
+    "metric": "OSWorld V2.1 83,3 %",
+    "score": 90,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 92,
+      "originality": 89,
+      "utility": 95,
+      "proof": 90,
+      "momentum": 88
+    },
+    "publishedAt": "2026-12-27T15:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Modèle ouvert MoE 763B sous licence MIT taillé pour le code et le computer use. Atteint 83,3 % sur le benchmark OSWorld V2.1.",
+    "shortDescriptionEn": "MIT-licensed 763B MoE open-weight model built for coding and computer use. Reaches 83.3% accuracy on OSWorld V2.1."
+  },
+  {
+    "id": "14",
+    "slug": "vramladder-local-763b",
+    "title": "vramladder.com (Local 763B Guide)",
+    "creator": "Communauté LocalLLaMA",
+    "category": "dev-agents-cyber",
+    "primaryModel": "DeepSeek-V4.1-Flash",
+    "stack": [
+      "tandem.cpp",
+      "Sushi",
+      "GGUF"
+    ],
+    "url": "https://vramladder.com",
+    "urlType": "live-demo",
+    "sourcePlatform": "Hacker News",
+    "imageUrl": null,
+    "tags": [
+      "free",
+      "local-model"
+    ],
+    "metric": "13–85 tok/s en local",
+    "score": 89,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 88,
+      "originality": 86,
+      "utility": 94,
+      "proof": 90,
+      "momentum": 87
+    },
+    "publishedAt": "2026-12-27T10:30:00Z",
+    "isNew48h": false,
+    "shortDescription": "Comparateur interactif de débits locaux pour faire tourner des modèles 763B sur VRAM hybride. Mesures communautaires vérifiées entre 13 et 85 tok/s.",
+    "shortDescriptionEn": "Interactive benchmark matrix for running 763B open models across hybrid VRAM setups. Verified community throughput from 13 to 85 tok/s."
+  },
+  {
+    "id": "15",
+    "slug": "working-computer-in-minecraft",
+    "title": "Working Computer in Minecraft",
+    "creator": "@jan_volad",
+    "category": "games-action",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Minecraft",
+      "Logique binaire"
+    ],
+    "url": "https://x.com/jan_volad/status/2136599504665366537",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "free"
+    ],
+    "metric": "9M blocs · Snake/Tetris",
+    "score": 89,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 94,
+      "originality": 95,
+      "utility": 78,
+      "proof": 89,
+      "momentum": 89
+    },
+    "publishedAt": "2026-12-26T22:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Ordinateur fonctionnel de 9 millions de blocs généré par portes logiques. Exécute réellement Snake et Tetris à l'intérieur du jeu.",
+    "shortDescriptionEn": "Working 9-million-block computer constructed out of binary logic gates. Actually runs playable Snake and Tetris inside Minecraft."
+  },
+  {
+    "id": "16",
+    "slug": "recreating-san-francisco-69-agents",
+    "title": "Recreating San Francisco (69 agents)",
+    "creator": "@asadbek",
+    "category": "worlds-3d",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Essaim 69 agents",
+      "Three.js"
+    ],
+    "url": "https://x.com/asadbek/status/2135543819357819005",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "<24 h · 160K bâtiments",
+    "score": 89,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 91,
+      "originality": 90,
+      "utility": 86,
+      "proof": 88,
+      "momentum": 90
+    },
+    "publishedAt": "2026-12-26T18:15:00Z",
+    "isNew48h": false,
+    "shortDescription": "Modélisation de 160 000 bâtiments de San Francisco coordonnée en moins de 24 h. Chaque quartier est raffiné par un essaim de 69 agents.",
+    "shortDescriptionEn": "160,000 San Francisco buildings generated in under 24 hours. Each district is refined collaboratively by a 69-agent swarm."
+  },
+  {
+    "id": "17",
+    "slug": "big-wave-surfing-webgl2",
+    "title": "Big-Wave Surfing WebGL2",
+    "creator": "@Leo_Elory",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "WebGL2 pur JS",
+      "Maths"
+    ],
+    "url": "https://x.com/Leo_Elory/status/2135137966590984366",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "~1 h · zéro moteur",
+    "score": 89,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 91,
+      "originality": 92,
+      "utility": 84,
+      "proof": 88,
+      "momentum": 90
+    },
+    "publishedAt": "2026-12-26T14:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Simulation de vagues géantes écrite en WebGL2 pur sans moteur tiers. Physique de glisse et écume synthétisées en une heure environ.",
+    "shortDescriptionEn": "Big-wave surfing physics coded in raw WebGL2 without any third-party engine. Wave math and foam shaders built in about one hour."
+  },
+  {
+    "id": "18",
+    "slug": "1-mb-flight-simulator",
+    "title": "1 MB Flight Simulator",
+    "creator": "@vib3coded",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "HTML unique",
+      "Three.js"
+    ],
+    "url": "https://x.com/vib3coded/status/2136805654270505278",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "1 Mo · 7,85 $ API",
+    "score": 89,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 90,
+      "originality": 91,
+      "utility": 85,
+      "proof": 90,
+      "momentum": 89
+    },
+    "publishedAt": "2026-12-26T09:30:00Z",
+    "isNew48h": false,
+    "shortDescription": "Simulateur de vol tenant dans un seul fichier HTML de 1 Mo. Généré de bout en bout pour seulement 7,85 $ de consommation API.",
+    "shortDescriptionEn": "Complete browser flight simulator packed inside a single 1 MB HTML file. Built end to end for just $7.85 in API spend."
+  },
+  {
+    "id": "19",
+    "slug": "trollvei-84-rallybench",
+    "title": "Trollvei 84 (RallyBench)",
+    "creator": "@matthewabides",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "Météo procédurale"
+    ],
+    "url": "https://x.com/matthewabides/status/2135357554809004311",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "Rendu pluie console",
+    "score": 89,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 92,
+      "originality": 89,
+      "utility": 84,
+      "proof": 89,
+      "momentum": 91
+    },
+    "publishedAt": "2026-12-25T21:40:00Z",
+    "isNew48h": false,
+    "shortDescription": "Spéciale de rallye norvégienne avec pluie dynamique et reflets de niveau console. Sert désormais de benchmark visuel pour les jeux IA.",
+    "shortDescriptionEn": "Norwegian mountain rally stage featuring procedural rain and console-grade reflections. Used as a visual benchmark for AI games."
+  },
+  {
+    "id": "20",
+    "slug": "nintendo-switch-flight-stick-diy",
+    "title": "Nintendo Switch Flight Stick DIY",
+    "creator": "@emmanuel_2m",
+    "category": "cad-hardware",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Claude 3D Builds",
+      "PCB"
+    ],
+    "url": "https://x.com/emmanuel_2m/status/2136780863543390259",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "3d-printable"
+    ],
+    "metric": "3D + PCB + simu vol",
+    "score": 88,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 90,
+      "originality": 93,
+      "utility": 86,
+      "proof": 86,
+      "momentum": 87
+    },
+    "publishedAt": "2026-12-25T16:10:00Z",
+    "isNew48h": false,
+    "shortDescription": "Manche de vol imprimable conçu avec son circuit PCB et son simulateur associé. Montre la continuité complète entre CAO et matériel réel.",
+    "shortDescriptionEn": "Printable flight stick designed alongside its custom PCB and test simulator. Showcases end-to-end continuity from CAD to hardware."
+  },
+  {
+    "id": "21",
+    "slug": "interactive-3d-car-engine",
+    "title": "Interactive 3D Car Engine",
+    "creator": "@christoph_roh",
+    "category": "science-physics",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "Mécanique 6 cyl"
+    ],
+    "url": "https://x.com/christoph_roh/status/2135105809646551195",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable",
+      "free"
+    ],
+    "metric": "<10 min · démontable",
+    "score": 88,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 89,
+      "originality": 88,
+      "utility": 91,
+      "proof": 86,
+      "momentum": 86
+    },
+    "publishedAt": "2026-12-25T12:20:00Z",
+    "isNew48h": false,
+    "shortDescription": "Moteur 6 cylindres interactif démontable pièce par pièce dans le navigateur. Assemblé en moins de dix minutes pour illustrer la cinématique.",
+    "shortDescriptionEn": "Interactive six-cylinder engine you can explode and inspect part by part. Generated in under ten minutes as a kinematics teaching tool."
+  },
+  {
+    "id": "22",
+    "slug": "pixellab-mcp-assets",
+    "title": "PixelLab MCP (Assets Pixel Art)",
+    "creator": "PixelLabAI",
+    "category": "dev-agents-cyber",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Claude Code",
+      "Serveur MCP"
+    ],
+    "url": "https://x.com/PixelLabAI/status/2130026491023122894",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "Sprites & tiles cohérents",
+    "score": 88,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 88,
+      "originality": 89,
+      "utility": 92,
+      "proof": 85,
+      "momentum": 86
+    },
+    "publishedAt": "2026-12-24T20:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Serveur MCP spécialisé pour produire des sprites animés et tilesets cohérents. Connecte directement Claude Code à un studio pixel art.",
+    "shortDescriptionEn": "Specialized MCP server generating cohesive animated sprites and tilesets. Bridges Claude Code directly to a pixel-art workflow."
+  },
+  {
+    "id": "23",
+    "slug": "testing-apps-on-real-phones",
+    "title": "Testing Apps on Real Phones",
+    "creator": "@RajmeetChandok",
+    "category": "dev-agents-cyber",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Claude Code",
+      "QA mobile"
+    ],
+    "url": "https://x.com/RajmeetChandok/status/2122744206783565878",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "free"
+    ],
+    "metric": "Tests sur vrais téléphones",
+    "score": 88,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 86,
+      "originality": 88,
+      "utility": 93,
+      "proof": 87,
+      "momentum": 86
+    },
+    "publishedAt": "2026-12-24T15:30:00Z",
+    "isNew48h": false,
+    "shortDescription": "Automatisation QA pilotant de vrais smartphones physiques depuis Claude Code. Détecte les régressions tactiles avant mise en boutique.",
+    "shortDescriptionEn": "Automated QA pipeline driving physical phones directly from Claude Code. Catches real touch and layout regressions before release."
+  },
+  {
+    "id": "24",
+    "slug": "aftershock-urban-destruction",
+    "title": "Aftershock (Destruction urbaine)",
+    "creator": "@mattshumer_",
+    "category": "games-action",
+    "primaryModel": "GPT-6.3 Astra",
+    "stack": [
+      "Spawn",
+      "Physique temps réel"
+    ],
+    "url": "https://x.com/mattshumer_/status/2131474253505573013",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "Ville destructible live",
+    "score": 87,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 88,
+      "originality": 90,
+      "utility": 81,
+      "proof": 87,
+      "momentum": 89
+    },
+    "publishedAt": "2026-12-24T11:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Bac à sable sismique avec effondrement d'immeubles calculé en temps réel. Généré avec Spawn et GPT-6.3 Astra sans pré-calcul.",
+    "shortDescriptionEn": "Seismic urban sandbox calculating building collapse physics live. Built with Spawn and GPT-6.3 Astra with zero baked animations."
+  },
+  {
+    "id": "25",
+    "slug": "3000-part-cargo-plane",
+    "title": "Designing a 3000-Part Cargo Plane",
+    "creator": "@NavierAI",
+    "category": "cad-hardware",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Prism",
+      "Aérodynamique CFD"
+    ],
+    "url": "https://x.com/NavierAI/status/2135805136861843753",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "3d-printable"
+    ],
+    "metric": "3 000+ pièces simulées",
+    "score": 87,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 91,
+      "originality": 90,
+      "utility": 85,
+      "proof": 85,
+      "momentum": 84
+    },
+    "publishedAt": "2026-12-23T19:45:00Z",
+    "isNew48h": false,
+    "shortDescription": "Avion-cargo paramétrique de plus de 3 000 pièces vérifié par simulation CFD. Illustre le couplage direct entre CAO industrielle et IA.",
+    "shortDescriptionEn": "Parametric 3,000+ part cargo aircraft verified via CFD airflow simulation. Illustrates tight coupling between industrial CAD and AI."
+  },
+  {
+    "id": "26",
+    "slug": "72-scenes-blender-kimi-k3-2-flash",
+    "title": "72 Scènes Blender — Kimi K3.2 Flash",
+    "creator": "Moonshot AI",
+    "category": "cinema-audio",
+    "primaryModel": "Kimi K3.2 Flash",
+    "stack": [
+      "Kimi K3.1 Pro",
+      "10 sous-agents"
+    ],
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "urlType": "article",
+    "sourcePlatform": "Google News",
+    "imageUrl": null,
+    "tags": [
+      "free"
+    ],
+    "metric": "0,30 $/M input · 1M ctx",
+    "score": 87,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 88,
+      "originality": 86,
+      "utility": 89,
+      "proof": 86,
+      "momentum": 86
+    },
+    "publishedAt": "2026-12-23T15:10:00Z",
+    "isNew48h": false,
+    "shortDescription": "Série de 72 scènes Blender orchestrées par 10 sous-agents Kimi K3.2 Flash. Contexte de 1M tokens facturé seulement 0,30 $ le million.",
+    "shortDescriptionEn": "Batch of 72 Blender scenes orchestrated by 10 Kimi K3.2 Flash sub-agents. Offers a 1M context window priced at just $0.30/M input."
+  },
+  {
+    "id": "27",
+    "slug": "marble-scooter-3d-print",
+    "title": "Testing a Marble Scooter (3D Print)",
+    "creator": "@hariprasad_bg",
+    "category": "cad-hardware",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Claude 3D Builds",
+      "Print FDM"
+    ],
+    "url": "https://x.com/hariprasad_bg/status/2135636383675117954",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "3d-printable"
+    ],
+    "metric": "Validé en simu & imprimé",
+    "score": 87,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 88,
+      "originality": 91,
+      "utility": 84,
+      "proof": 87,
+      "momentum": 85
+    },
+    "publishedAt": "2026-12-23T10:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Trottinette mécanique à billes simulée puis imprimée en FDM sans retouche. Prouve la fiabilité géométrique des modèles 3D générés.",
+    "shortDescriptionEn": "Mechanical marble scooter simulated in physics then FDM printed directly. Proves practical tolerance accuracy from AI-generated CAD."
+  },
+  {
+    "id": "28",
+    "slug": "claude-opus-bridge-challenge",
+    "title": "Claude Opus 5.6 Bridge Challenge",
+    "creator": "@oguzsai",
+    "category": "science-physics",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Benchmark physique vs Sonnet"
+    ],
+    "url": "https://x.com/oguzsai/status/2135159303791051030",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "free"
+    ],
+    "metric": "80 t supportées (4× Sonnet)",
+    "score": 86,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 86,
+      "originality": 85,
+      "utility": 85,
+      "proof": 89,
+      "momentum": 85
+    },
+    "publishedAt": "2026-12-22T18:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Épreuve de résistance structurelle comparant les treillis dessinés par Opus 5.6. Le pont tient 80 tonnes, soit quatre fois le score de Sonnet.",
+    "shortDescriptionEn": "Structural truss stress test benchmarking bridge designs by Opus 5.6. Holds 80 metric tons, roughly four times the Sonnet baseline."
+  },
+  {
+    "id": "29",
+    "slug": "standing-rain-fps",
+    "title": "Standing Rain (FPS fige-tempête)",
+    "creator": "@RezAIT00",
+    "category": "games-action",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "Prompt public"
+    ],
+    "url": "https://x.com/RezAIT00/status/2135112945306857615",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable",
+      "prompt-public"
+    ],
+    "metric": "Prompt complet publié",
+    "score": 85,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 86,
+      "originality": 88,
+      "utility": 84,
+      "proof": 83,
+      "momentum": 84
+    },
+    "publishedAt": "2026-12-22T14:20:00Z",
+    "isNew48h": false,
+    "shortDescription": "FPS atmosphérique permettant de figer les gouttes de pluie en plein vol. L'intégralité du prompt de construction est partagée publiquement.",
+    "shortDescriptionEn": "Atmospheric FPS where you freeze storm raindrops mid-air during combat. The entire generation prompt is openly shared with readers."
+  },
+  {
+    "id": "30",
+    "slug": "chocolate-cake-13-agents-blender",
+    "title": "Chocolate Cake — 13 Agents Blender",
+    "creator": "@DhruvvSaroha",
+    "category": "cinema-audio",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "13 agents parallèles",
+      "Blender"
+    ],
+    "url": "https://x.com/DhruvvSaroha/status/2135477256680333553",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "free"
+    ],
+    "metric": "20 min · photoréaliste",
+    "score": 84,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 88,
+      "originality": 84,
+      "utility": 78,
+      "proof": 84,
+      "momentum": 84
+    },
+    "publishedAt": "2026-12-22T09:15:00Z",
+    "isNew48h": false,
+    "shortDescription": "Rendu culinaire photoréaliste façonné par 13 agents spécialisés sous Blender. Shaders de glaçage et éclairage finalisés en 20 minutes.",
+    "shortDescriptionEn": "Photorealistic pastry render orchestrated by 13 specialist Blender agents. Subsurface icing shaders and studio lighting done in 20 minutes."
+  },
+  {
+    "id": "31",
+    "slug": "paris-3d-nyc-skyline-deepseek",
+    "title": "Paris 3D & NYC Skyline (16 Agents)",
+    "creator": "@RezAIT00",
+    "category": "worlds-3d",
+    "primaryModel": "DeepSeek-V4.1-Flash",
+    "stack": [
+      "Open-Weight MIT",
+      "Benchmark"
+    ],
+    "url": "https://x.com/RezAIT00/status/2132462759807795390",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "open-source",
+      "local-model"
+    ],
+    "metric": "16 sous-agents vs fermés",
+    "score": 83,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 84,
+      "originality": 82,
+      "utility": 85,
+      "proof": 82,
+      "momentum": 82
+    },
+    "publishedAt": "2026-12-21T19:00:00Z",
+    "isNew48h": false,
+    "shortDescription": "Comparatif visuel entre 16 sous-agents open-weight DeepSeek et modèles fermés. Reconstruit les silhouettes de Paris et Manhattan avec fidélité.",
+    "shortDescriptionEn": "Visual benchmark pitting 16 open-weight DeepSeek sub-agents against closed models. Reconstructs recognizable Paris and Manhattan skylines."
+  },
+  {
+    "id": "32",
+    "slug": "tiki-bay-theme-park",
+    "title": "Tiki Bay Theme Park (0,41 $ API)",
+    "creator": "@stevibe",
+    "category": "games-action",
+    "primaryModel": "DeepSeek-V4.1-Flash",
+    "stack": [
+      "Cache 99,8 %",
+      "Three.js"
+    ],
+    "url": "https://x.com/stevibe/status/2132463675219091664",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable",
+      "free"
+    ],
+    "metric": "0,41 $ d'API au total !",
+    "score": 80,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 81,
+      "originality": 83,
+      "utility": 82,
+      "proof": 79,
+      "momentum": 77
+    },
+    "publishedAt": "2026-12-21T12:30:00Z",
+    "isNew48h": false,
+    "shortDescription": "Parc d'attractions tropical interactif créé avec un taux de cache de 99,8 %. Coût total d'inférence API limité à 0,41 $ pour tout le projet.",
+    "shortDescriptionEn": "Interactive tropical theme park crafted with 99.8% prompt cache hit rate. Total API inference bill came out to just $0.41."
+  },
+  {
+    "id": "33",
+    "slug": "abmaxx-coach-abdos-ia",
+    "title": "AbMaxx (Coach abdos IA)",
+    "creator": "@linoleighton",
+    "category": "business-saas",
+    "primaryModel": "Multi-modèles",
+    "stack": [
+      "Mobile",
+      "Vision IA",
+      "RevenueCat"
+    ],
+    "url": "https://trustmrr.com",
+    "urlType": "app",
+    "sourcePlatform": "TrustMRR / Web",
+    "imageUrl": null,
+    "tags": [
+      "revenue-verified"
+    ],
+    "metric": "31,8K $ MRR vérifié",
+    "score": 94,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 93,
+      "originality": 94,
+      "utility": 94,
+      "proof": 96,
+      "momentum": 95
+    },
+    "publishedAt": "2026-11-12T10:00:00Z",
+    "metrics": {
+      "revenueNote": "Revenus vérifiés via RevenueCat (index trustmrr.com)"
+    },
+    "shortDescription": "App mobile d'analyse photo IA affichant 67K–71,7K $/mois et ~31,8K $ MRR vérifiés via RevenueCat.",
+    "shortDescriptionEn": "AI photo analysis mobile app reaching $67K–$71.7K/mo and ~$31.8K verified MRR on RevenueCat."
+  },
+  {
+    "id": "34",
+    "slug": "getebook-ai-generateur-kdp",
+    "title": "GETebook.ai (Générateur KDP)",
+    "creator": "Bogdan Dragomir",
+    "category": "business-saas",
+    "primaryModel": "Multi-modèles",
+    "stack": [
+      "Lovable",
+      "Stripe",
+      "Meta Ads"
+    ],
+    "url": "https://trustmrr.com",
+    "urlType": "app",
+    "sourcePlatform": "TrustMRR / Web",
+    "imageUrl": null,
+    "tags": [
+      "revenue-verified"
+    ],
+    "metric": "180,5K $ en 5 mois",
+    "score": 93,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 93,
+      "originality": 94,
+      "utility": 93,
+      "proof": 95,
+      "momentum": 94
+    },
+    "publishedAt": "2026-11-08T09:00:00Z",
+    "metrics": {
+      "revenueNote": "Revenus vérifiés via Stripe API (index trustmrr.com)"
+    },
+    "shortDescription": "Générateur d'ebooks passé de 249 $ à 13,1K $ MRR Stripe après pivot marketing sans essai gratuit.",
+    "shortDescriptionEn": "Ebook generator scaled from $249 to $13.1K Stripe MRR after a no-free-trial marketing pivot."
+  },
+  {
+    "id": "35",
+    "slug": "footballgpt-outils-coachs-b2b",
+    "title": "FootballGPT (Outils coachs B2B)",
+    "creator": "Indépendant",
+    "category": "business-saas",
+    "primaryModel": "Multi-modèles",
+    "stack": [
+      "Next.js",
+      "Supabase",
+      "Stripe"
+    ],
+    "url": "https://trustmrr.com",
+    "urlType": "app",
+    "sourcePlatform": "TrustMRR / Web",
+    "imageUrl": null,
+    "tags": [
+      "revenue-verified"
+    ],
+    "metric": "4,3K $ MRR · 84% marge",
+    "score": 91,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 92,
+      "originality": 90,
+      "utility": 91,
+      "proof": 93,
+      "momentum": 92
+    },
+    "publishedAt": "2026-11-02T14:00:00Z",
+    "metrics": {
+      "revenueNote": "Revenus vérifiés via Stripe (index trustmrr.com)"
+    },
+    "shortDescription": "Suite B2B de 22 outils pour entraîneurs (analyse vidéo squelette et exercices) à 84 % de marge brute.",
+    "shortDescriptionEn": "B2B suite of 22 coaching tools (skeleton video analysis & drills) at 84% gross margin."
+  },
+  {
+    "id": "36",
+    "slug": "rewired-screen-time-blocker",
+    "title": "Rewired: Screen Time Blocker",
+    "creator": "Indépendant",
+    "category": "business-saas",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Rork",
+      "Claude Code",
+      "iOS"
+    ],
+    "url": "https://trustmrr.com",
+    "urlType": "app",
+    "sourcePlatform": "TrustMRR / Web",
+    "imageUrl": null,
+    "tags": [
+      "revenue-verified"
+    ],
+    "metric": "1,9K $ MRR · 75% marge",
+    "score": 81,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 80,
+      "originality": 81,
+      "utility": 81,
+      "proof": 83,
+      "momentum": 82
+    },
+    "publishedAt": "2026-10-25T16:00:00Z",
+    "metrics": {
+      "revenueNote": "Revenus vérifiés via RevenueCat (index trustmrr.com)"
+    },
+    "shortDescription": "Bloqueur de temps d'écran iOS construit avec Rork et Claude Code comptant 714 abonnés actifs.",
+    "shortDescriptionEn": "iOS screen time blocker built with Rork and Claude Code with 714 active subscribers."
+  },
+  {
+    "id": "37",
+    "slug": "featuretape-ph-challenge-20",
+    "title": "FeatureTape (PH Challenge #20)",
+    "creator": "LapuAI",
+    "category": "business-saas",
+    "primaryModel": "GPT-6.3 Astra",
+    "stack": [
+      "Electron",
+      "iOS Sim",
+      "Vidéo"
+    ],
+    "url": "https://www.producthunt.com",
+    "urlType": "app",
+    "sourcePlatform": "Product Hunt",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "Top 20 OpenAI×YC",
+    "score": 88,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 88,
+      "originality": 89,
+      "utility": 88,
+      "proof": 88,
+      "momentum": 89
+    },
+    "publishedAt": "2026-12-18T11:00:00Z",
+    "metrics": {
+      "revenueNote": "Sélectionné sur Product Hunt (OpenAI × YC Challenge)"
+    },
+    "shortDescription": "Agent marketing filmant automatiquement votre app, montant la démo vidéo et la publiant.",
+    "shortDescriptionEn": "Marketing agent that automatically records your app, edits the demo video, and publishes it."
+  },
+  {
+    "id": "38",
+    "slug": "stepinside-ph-challenge-21",
+    "title": "stepinside (PH Challenge #21)",
+    "creator": "Miguel",
+    "category": "business-saas",
+    "primaryModel": "GPT-6.3 Astra",
+    "stack": [
+      "3D",
+      "Immobilier",
+      "Web"
+    ],
+    "url": "https://www.producthunt.com",
+    "urlType": "app",
+    "sourcePlatform": "Product Hunt",
+    "imageUrl": null,
+    "tags": [
+      "playable"
+    ],
+    "metric": "URL → Visite 3D",
+    "score": 87,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 88,
+      "originality": 86,
+      "utility": 87,
+      "proof": 87,
+      "momentum": 88
+    },
+    "publishedAt": "2026-12-17T15:00:00Z",
+    "metrics": {
+      "revenueNote": "Sélectionné sur Product Hunt (OpenAI × YC Challenge)"
+    },
+    "shortDescription": "Transforme n'importe quelle annonce Zillow, Redfin ou Airbnb en visite 3D navigable.",
+    "shortDescriptionEn": "Turns any Zillow, Redfin, or Airbnb listing URL into a navigable 3D walkthrough."
+  },
+  {
+    "id": "39",
+    "slug": "3-appareils-electroniques-sans-retouche-pcb",
+    "title": "3 Appareils Électroniques sans retouche PCB",
+    "creator": "Anthropic + Diode",
+    "category": "cad-hardware",
+    "primaryModel": "Claude Fable 5.2",
+    "stack": [
+      "PCB Gym 69%",
+      "CAD",
+      "Firmware"
+    ],
+    "url": "https://anthropic.com/research/claude-electronics-design",
+    "urlType": "article",
+    "sourcePlatform": "Google News",
+    "imageUrl": null,
+    "tags": [
+      "3d-printable"
+    ],
+    "metric": "69 % PCB Gym · 1er essai",
+    "score": 96,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 95,
+      "originality": 96,
+      "utility": 96,
+      "proof": 96,
+      "momentum": 97
+    },
+    "publishedAt": "2026-12-28T13:00:00Z",
+    "shortDescription": "Speakerphone USB-C, hub vocal et animal virtuel conçus, routés et fabriqués sans retouche électrique.",
+    "shortDescriptionEn": "USB-C speakerphone, voice hub, and virtual pet designed and manufactured with zero PCB rework."
+  },
+  {
+    "id": "40",
+    "slug": "deux-problemes-de-trous-noirs-en-lean",
+    "title": "Deux problèmes de trous noirs en Lean",
+    "creator": "Anthropic",
+    "category": "science-physics",
+    "primaryModel": "Claude Fable 5.2",
+    "stack": [
+      "22 agents",
+      "Lean 4"
+    ],
+    "url": "https://www.anthropic.com",
+    "urlType": "article",
+    "sourcePlatform": "Google News",
+    "imageUrl": null,
+    "tags": [
+      "free"
+    ],
+    "metric": "Preuves vérifiées Lean",
+    "score": 98,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 98,
+      "originality": 99,
+      "utility": 98,
+      "proof": 98,
+      "momentum": 99
+    },
+    "publishedAt": "2026-12-27T17:00:00Z",
+    "shortDescription": "Résolution formelle de deux problèmes ouverts de gravité quantique (Hawking-Page) en ~6 semaines.",
+    "shortDescriptionEn": "Formal Lean-verified solutions to two open black hole quantum gravity problems in ~6 weeks."
+  },
+  {
+    "id": "41",
+    "slug": "dernier-theoreme-de-fermat-30-h-lean",
+    "title": "Dernier Théorème de Fermat (30 h Lean)",
+    "creator": "Anthropic",
+    "category": "science-physics",
+    "primaryModel": "Claude Fable 5.2",
+    "stack": [
+      "~1 000 agents",
+      "Lean 4"
+    ],
+    "url": "https://www.anthropic.com",
+    "urlType": "article",
+    "sourcePlatform": "Google News",
+    "imageUrl": null,
+    "tags": [
+      "free"
+    ],
+    "metric": "30 h · 1 000 agents",
+    "score": 95,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 96,
+      "originality": 94,
+      "utility": 95,
+      "proof": 95,
+      "momentum": 96
+    },
+    "publishedAt": "2026-12-26T12:00:00Z",
+    "shortDescription": "Formalisation complète en Lean en 30 heures grâce à un essaim d'environ 1 000 agents Fable 5.2.",
+    "shortDescriptionEn": "Full Lean formalization completed in 30 hours using a swarm of ~1,000 Fable 5.2 agents."
+  },
+  {
+    "id": "42",
+    "slug": "detection-wi-fi-esp32-sans-camera",
+    "title": "Détection Wi-Fi ESP32 sans caméra",
+    "creator": "@josegarciaor",
+    "category": "science-physics",
+    "primaryModel": "GPT-6.3 Astra",
+    "stack": [
+      "ESP32",
+      "Signal RF",
+      "IoT"
+    ],
+    "url": "https://x.com/josegarciaor/status/2132056423597322548",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "3d-printable",
+      "free"
+    ],
+    "metric": "Présence humaine sans optique",
+    "score": 88,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 87,
+      "originality": 88,
+      "utility": 88,
+      "proof": 88,
+      "momentum": 89
+    },
+    "publishedAt": "2026-12-21T09:00:00Z",
+    "shortDescription": "Détection des mouvements humains via les micro-variations d'ondes Wi-Fi sur cartes ESP32.",
+    "shortDescriptionEn": "Human motion detection via ambient Wi-Fi signal fluctuations on inexpensive ESP32 boards."
+  },
+  {
+    "id": "43",
+    "slug": "fairwind-cyber-sec-bench-pro-88-2",
+    "title": "Fairwind Cyber (SEC-bench Pro 88,2 %)",
+    "creator": "Google DeepMind",
+    "category": "dev-agents-cyber",
+    "primaryModel": "Gemini 4 Carbon",
+    "stack": [
+      "Antigravity",
+      "Cyberdéfense"
+    ],
+    "url": "https://deepmind.google",
+    "urlType": "article",
+    "sourcePlatform": "Google News",
+    "imageUrl": null,
+    "tags": [
+      "free"
+    ],
+    "metric": "SEC-bench 88,2 %",
+    "score": 92,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 92,
+      "originality": 93,
+      "utility": 92,
+      "proof": 92,
+      "momentum": 93
+    },
+    "publishedAt": "2026-12-24T10:30:00Z",
+    "shortDescription": "Capacités avancées d'audit défensif et remédiation automatisée de vulnérabilités (CWE-bench 71 %).",
+    "shortDescriptionEn": "Defensive security auditing and automated vulnerability remediation (CWE-bench 71%)."
+  },
+  {
+    "id": "44",
+    "slug": "mountain-king-boss-open-source",
+    "title": "Mountain King (Boss open-source)",
+    "creator": "@prasenx",
+    "category": "games-action",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "Prompt public"
+    ],
+    "url": "https://github.com/StarKnightt/mountain-king",
+    "urlType": "github",
+    "repoUrl": "https://github.com/StarKnightt/mountain-king",
+    "sourcePlatform": "GitHub",
+    "imageUrl": "https://opengraph.githubassets.com/1/StarKnightt/mountain-king",
+    "tags": [
+      "open-source",
+      "playable",
+      "prompt-public"
+    ],
+    "metric": "Boss montagne open-source",
+    "score": 89,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 90,
+      "originality": 88,
+      "utility": 87,
+      "proof": 91,
+      "momentum": 90
+    },
+    "publishedAt": "2026-12-22T15:00:00Z",
+    "shortDescription": "Combat de boss épique contre une montagne vivante qui s'éveille, code et prompt entièrement ouverts.",
+    "shortDescriptionEn": "Epic boss battle against an awakening mountain giant with full open-source code and prompt."
+  },
+  {
+    "id": "45",
+    "slug": "off-the-page-vancouver-dessine",
+    "title": "Off the Page (Vancouver dessiné)",
+    "creator": "@danluu",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "WebGL",
+      "Style crayon"
+    ],
+    "url": "https://danluu.com/game/vancouver/",
+    "urlType": "live-demo",
+    "sourcePlatform": "Hacker News",
+    "imageUrl": null,
+    "tags": [
+      "playable",
+      "free"
+    ],
+    "metric": "Jouable navigateur",
+    "score": 85,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 84,
+      "originality": 85,
+      "utility": 85,
+      "proof": 85,
+      "momentum": 86
+    },
+    "publishedAt": "2026-12-20T18:00:00Z",
+    "shortDescription": "Jeu de skate stylisé dans une reconstitution de Vancouver entièrement rendue au crayon papier.",
+    "shortDescriptionEn": "Stylized skateboarding game set in a hand-drawn pencil-sketch recreation of Vancouver."
+  },
+  {
+    "id": "46",
+    "slug": "brinehallow-action-rpg-gothique",
+    "title": "Brinehallow (Action-RPG gothique)",
+    "creator": "Meng To",
+    "category": "games-action",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Seedream 5",
+      "Muse 2",
+      "Tripo3D"
+    ],
+    "url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-games",
+    "urlType": "github",
+    "repoUrl": "https://github.com/JackChen-me/awesome-claude-opus-5.6-games",
+    "sourcePlatform": "GitHub",
+    "imageUrl": "https://opengraph.githubassets.com/1/JackChen-me/awesome-claude-opus-5.6-games",
+    "tags": [
+      "open-source",
+      "playable"
+    ],
+    "metric": "3 jours · 5 Mrd tokens",
+    "score": 90,
+    "tier": "S",
+    "scoreBreakdown": {
+      "craft": 90,
+      "originality": 91,
+      "utility": 88,
+      "proof": 92,
+      "momentum": 91
+    },
+    "publishedAt": "2026-12-25T11:00:00Z",
+    "shortDescription": "Action-RPG gothique isométrique façon Bloodborne répertorié dans le hub communautaire Opus 5.6.",
+    "shortDescriptionEn": "Isometric gothic Action-RPG inspired by Bloodborne, featured in the Opus 5.6 games hub."
+  },
+  {
+    "id": "47",
+    "slug": "caldera-run-three-js-jouable",
+    "title": "Caldera Run (Three.js jouable)",
+    "creator": "Communauté",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "WebGL"
+    ],
+    "url": "https://playcalderarun.com",
+    "urlType": "live-demo",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable",
+      "free"
+    ],
+    "metric": "Démo browser directe",
+    "score": 84,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 85,
+      "originality": 83,
+      "utility": 84,
+      "proof": 84,
+      "momentum": 85
+    },
+    "publishedAt": "2026-12-19T14:00:00Z",
+    "shortDescription": "Jeu de course WebGL/Three.js ultra-fluide illustrant les bonnes pratiques d'optimisation fin 2026.",
+    "shortDescriptionEn": "Smooth WebGL/Three.js browser racing game showcasing late-2026 procedural rendering practices."
+  },
+  {
+    "id": "48",
+    "slug": "world-night-ride-conduite-nocturne",
+    "title": "World Night Ride (Conduite nocturne)",
+    "creator": "Communauté",
+    "category": "racing-flight",
+    "primaryModel": "Claude Opus 5.6",
+    "stack": [
+      "Three.js",
+      "Shaders"
+    ],
+    "url": "https://world-night-ride.pages.dev/",
+    "urlType": "live-demo",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "playable",
+      "free"
+    ],
+    "metric": "Jouable instantanément",
+    "score": 83,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 82,
+      "originality": 83,
+      "utility": 83,
+      "proof": 83,
+      "momentum": 84
+    },
+    "publishedAt": "2026-12-16T20:00:00Z",
+    "shortDescription": "Expérience de conduite nocturne atmosphérique dans le navigateur sans aucun téléchargement.",
+    "shortDescriptionEn": "Atmospheric night driving browser experience playable instantly with zero download."
+  },
+  {
+    "id": "49",
+    "slug": "film-45s-kimi-k3-1-pro-yue2",
+    "title": "Film 45s Kimi K3.1 Pro + YuE2",
+    "creator": "@superalesha",
+    "category": "cinema-audio",
+    "primaryModel": "Kimi K3.1 Pro",
+    "stack": [
+      "Three.js",
+      "Blender",
+      "4×RTX 3090"
+    ],
+    "url": "https://github.com/yihui-dev/awesome-kimi-k3-1-videos",
+    "urlType": "github",
+    "repoUrl": "https://github.com/yihui-dev/awesome-kimi-k3-1-videos",
+    "sourcePlatform": "GitHub",
+    "imageUrl": "https://opengraph.githubassets.com/1/yihui-dev/awesome-kimi-k3-1-videos",
+    "tags": [
+      "open-source",
+      "prompt-public"
+    ],
+    "metric": "1 prompt · musique locale",
+    "score": 87,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 87,
+      "originality": 88,
+      "utility": 87,
+      "proof": 89,
+      "momentum": 88
+    },
+    "publishedAt": "2026-12-23T13:30:00Z",
+    "shortDescription": "Film de lancement 45 s avec musique générée localement par YuE2 sur 4×RTX 3090.",
+    "shortDescriptionEn": "45-second launch film with music generated locally via YuE2 on 4x RTX 3090 GPUs."
+  },
+  {
+    "id": "50",
+    "slug": "nyc-skyline-16-sous-agents",
+    "title": "NYC Skyline (16 sous-agents)",
+    "creator": "@RezAIT00",
+    "category": "worlds-3d",
+    "primaryModel": "DeepSeek-V4.1-Flash",
+    "stack": [
+      "Open-Weight MIT",
+      "16 agents"
+    ],
+    "url": "https://x.com/RezAIT00/status/2132468432788468024",
+    "urlType": "social-post",
+    "sourcePlatform": "X / Awesome",
+    "imageUrl": null,
+    "tags": [
+      "open-source",
+      "local-model"
+    ],
+    "metric": "16 agents · open-weight",
+    "score": 84,
+    "tier": "A",
+    "scoreBreakdown": {
+      "craft": 85,
+      "originality": 83,
+      "utility": 84,
+      "proof": 86,
+      "momentum": 85
+    },
+    "publishedAt": "2026-12-15T17:00:00Z",
+    "shortDescription": "Reconstitution urbaine comparative NYC réalisée par 16 sous-agents DeepSeek-V4.1-Flash MIT.",
+    "shortDescriptionEn": "NYC skyline built by 16 DeepSeek-V4.1-Flash MIT sub-agents benchmarked against closed models."
+  }
+]

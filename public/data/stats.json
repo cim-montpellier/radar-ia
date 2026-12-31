@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-12-31T04:17:00Z",
+  "totalProjects": 50,
+  "modelsCount": 9,
+  "categoriesCount": 8,
+  "tierSCount": 21,
+  "tierACount": 29,
+  "directLinksCount": 25,
+  "socialPostsCount": 25,
+  "byModel": [
+    {
+      "label": "Claude Opus 5.6",
+      "count": 28,
+      "color": "#F59E0B"
+    },
+    {
+      "label": "GPT-6.3 Astra",
+      "count": 5,
+      "color": "#10B981"
+    },
+    {
+      "label": "DeepSeek-V4.1-Flash",
+      "count": 5,
+      "color": "#06B6D4"
+    },
+    {
+      "label": "Multi-modèles",
+      "count": 5,
+      "color": "#EC4899"
+    },
+    {
+      "label": "Claude Fable 5.2",
+      "count": 3,
+      "color": "#D97706"
+    },
+    {
+      "label": "Gemini 4 Neon",
+      "count": 1,
+      "color": "#3B82F6"
+    },
+    {
+      "label": "Gemini 4 Carbon",
+      "count": 1,
+      "color": "#0EA5E9"
+    },
+    {
+      "label": "Kimi K3.2 Flash",
+      "count": 1,
+      "color": "#A855F7"
+    },
+    {
+      "label": "Kimi K3.1 Pro",
+      "count": 1,
+      "color": "#8B5CF6"
+    }
+  ],
+  "byCategory": [
+    {
+      "id": "racing-flight",
+      "count": 10
+    },
+    {
+      "id": "games-action",
+      "count": 9
+    },
+    {
+      "id": "business-saas",
+      "count": 7
+    },
+    {
+      "id": "dev-agents-cyber",
+      "count": 6
+    },
+    {
+      "id": "worlds-3d",
+      "count": 5
+    },
+    {
+      "id": "science-physics",
+      "count": 5
+    },
+    {
+      "id": "cinema-audio",
+      "count": 4
+    },
+    {
+      "id": "cad-hardware",
+      "count": 4
+    }
+  ]
+}

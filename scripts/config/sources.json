@@ -1,0 +1,48 @@
+{
+  "timezone": "Europe/Paris",
+  "cron": "17 4,16 * * *",
+  "cronSixHourAlternative": "17 1,7,13,19 * * *",
+  "collectors": [
+    {
+      "id": "github-awesome",
+      "name": "GitHub Awesome Lists",
+      "repos": [
+        "flowith-ai/awesome-gpt-6.3-astra",
+        "fengyiqicoder/awesome-opus-5.6",
+        "JackChen-me/awesome-claude-opus-5.6-games",
+        "yihui-dev/awesome-kimi-k3-1-videos",
+        "witnesstodark/broken-sky"
+      ]
+    },
+    {
+      "id": "github-search",
+      "name": "GitHub REST Search",
+      "queries": [
+        "opus 5.6 three.js OR webgl",
+        "gpt-6.3 astra OR fable 5.2",
+        "gemini 4 neon OR carbon",
+        "deepseek-v4.1 OR kimi k3.2"
+      ]
+    },
+    { "id": "hackernews", "name": "Hacker News Algolia" },
+    { "id": "producthunt", "name": "Product Hunt RSS" },
+    { "id": "youtube-rss", "name": "YouTube Atom RSS" },
+    {
+      "id": "itch-rss",
+      "name": "itch.io Tag RSS",
+      "tags": ["ai", "claude", "threejs", "procedural"]
+    },
+    { "id": "bluesky", "name": "Bluesky Author Feeds" },
+    { "id": "huggingface", "name": "Hugging Face Spaces & Models" },
+    { "id": "google-news-rss", "name": "Google News RSS + Lobste.rs" }
+  ],
+  "forbiddenEndpoints": [
+    "reddit.com/.../.json",
+    "reddit.com/.../.rss",
+    "nitter.*",
+    "public.api.bsky.app/xrpc/app.bsky.feed.searchPosts",
+    "api.x.com/2/*",
+    "gemini-2.5-*",
+    "gemini-4-argon"
+  ]
+}

@@ -1,0 +1,38 @@
+name: Signaler un lien mort ou une erreur
+description: Signaler un lien cassé, une métrique obsolète ou une mauvaise attribution de modèle IA.
+title: "[Lien mort] "
+labels: ["bug", "data-fix"]
+body:
+  - type: input
+    id: slug_or_url
+    attributes:
+      label: Projet concerné (titre, slug ou URL)
+      placeholder: "Ex : trustmrr / https://..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Type de problème
+      options:
+        - Lien 404 / domaine expiré
+        - Mauvais modèle IA attribué
+        - Métrique / revenu obsolète
+        - Vignette cassée ou doublon
+    validations:
+      required: true
+
+  - type: input
+    id: replacement_url
+    attributes:
+      label: Lien de remplacement (si connu)
+      placeholder: "https://..."
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Précisions
+      placeholder: "Date constatée, code HTTP ou source corrigée."
+    validations:
+      required: true

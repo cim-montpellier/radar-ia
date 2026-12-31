@@ -1,0 +1,5 @@
+[
+  {
+    "_comment": "Ajoutez ici vos projets vérifiés manuellement (même format que public/data/projects.json). Ils sont fusionnés automatiquement par scripts/build-catalog.mjs."
+  }
+]

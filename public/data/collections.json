@@ -1,0 +1,159 @@
+{
+  "tracks": [
+    {
+      "id": "playable-games",
+      "titleFr": "Top Jeux jouables dans le navigateur",
+      "titleEn": "Top Browser-Playable Games",
+      "descriptionFr": "Du MMORPG Unreal Engine aux micro-simulateurs WebGL2 ultra-compacts, prêts à lancer ou à explorer.",
+      "descriptionEn": "From Unreal Engine MMORPGs to sub-10 MB WebGL2 racers ready to launch or study.",
+      "slugs": [
+        "world-of-oldcraft-broken-sky",
+        "7-7-mb-driving-game",
+        "flying-racing-car-threejs-skills",
+        "snowbody-snowboard-webcam",
+        "arrakeen-sandworms-multi",
+        "fall-up-racing-into-the-sky",
+        "1-mb-flight-simulator",
+        "trollvei-84-rallybench"
+      ],
+      "bonusLinks": [
+        {
+          "title": "Caldera Run",
+          "url": "https://playcalderarun.com",
+          "labelFr": "Jeu jouable bonus",
+          "labelEn": "Bonus playable game"
+        },
+        {
+          "title": "World Night Ride",
+          "url": "https://world-night-ride.pages.dev/",
+          "labelFr": "Jeu jouable bonus",
+          "labelEn": "Bonus playable game"
+        }
+      ]
+    },
+    {
+      "id": "verified-saas",
+      "titleFr": "Business & SaaS vérifiés",
+      "titleEn": "Verified Businesses & SaaS",
+      "descriptionFr": "Produits rentables adossés à des revenus Stripe/RevenueCat vérifiables et des piles légères.",
+      "descriptionEn": "Revenue-generating indie products backed by transparent Stripe/RevenueCat ledgers.",
+      "slugs": ["trustmrr", "pixellab-mcp-assets", "testing-apps-on-real-phones"],
+      "bonusLinks": [
+        {
+          "title": "Shipped & Paid",
+          "url": "https://shippedandpaid.com/",
+          "labelFr": "Catalogue de revenus",
+          "labelEn": "Revenue showcase"
+        }
+      ]
+    },
+    {
+      "id": "open-weight-under-2",
+      "titleFr": "Prouesses Open-Weight / Local < 2 $",
+      "titleEn": "Open-Weight & Local Builds < $2",
+      "descriptionFr": "Créations bluffantes réalisées avec DeepSeek-V4.1-Flash, Kimi K3.2 Flash ou en local sur VRAM hybride.",
+      "descriptionEn": "Standout builds shipped with DeepSeek-V4.1-Flash, Kimi K3.2 Flash, or local hybrid VRAM.",
+      "slugs": [
+        "deepseek-v4-1-flash-1214",
+        "vramladder-local-763b",
+        "72-scenes-blender-kimi-k3-2-flash",
+        "paris-3d-nyc-skyline-deepseek",
+        "tiki-bay-theme-park"
+      ]
+    },
+    {
+      "id": "cad-hardware-3d",
+      "titleFr": "CAD, Hardware & Impression 3D",
+      "titleEn": "CAD, Hardware & 3D Printing",
+      "descriptionFr": "Conceptions mécaniques paramétriques, circuits PCB, simulations aérodynamiques et pièces imprimées en FDM.",
+      "descriptionEn": "Parametric mechanical builds, custom PCBs, CFD airframes, and working FDM-printed hardware.",
+      "slugs": [
+        "nintendo-switch-flight-stick-diy",
+        "3000-part-cargo-plane",
+        "marble-scooter-3d-print",
+        "interactive-3d-car-engine",
+        "claude-opus-bridge-challenge"
+      ]
+    }
+  ],
+  "megaCatalogs": [
+    {
+      "title": "awesome-claude-opus-5.6-games",
+      "url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-games",
+      "metric": "Jeux jouables",
+      "noteFr": "Sélection communautaire de jeux WebGL2 et Three.js construits avec Claude Opus 5.6.",
+      "noteEn": "Community index of playable WebGL2 and Three.js games built with Claude Opus 5.6."
+    },
+    {
+      "title": "awesome-opus-5.6",
+      "url": "https://github.com/fengyiqicoder/awesome-opus-5.6",
+      "metric": "504+ démos live",
+      "noteFr": "Catalogue massif mis à jour toutes les 12h couvrant simulations, outils et mondes 3D.",
+      "noteEn": "Large directory refreshed every 12h across simulations, tools, and 3D worlds."
+    },
+    {
+      "title": "awesome-gpt-6.3-astra",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "metric": "2 908+ créations",
+      "noteFr": "Répertoire de cas pratiques GPT-6.3 Astra allant de l'audio natif à la physique temps réel.",
+      "noteEn": "Index of GPT-6.3 Astra builds spanning native audio, code, and real-time physics."
+    },
+    {
+      "title": "awesome-kimi-k3-1-videos",
+      "url": "https://github.com/yihui-dev/awesome-kimi-k3-1-videos",
+      "metric": "187+ vidéos & 3D",
+      "noteFr": "Collection de rendus Blender, animations et séquences générées avec Kimi K3.1 / K3.2.",
+      "noteEn": "Curated gallery of Blender renders, animations, and scenes created with Kimi K3.1 / K3.2."
+    },
+    {
+      "title": "Three.js Eval",
+      "url": "https://threejseval.com",
+      "metric": "Benchmarks 3D",
+      "noteFr": "Comparatifs côte à côte des scènes Three.js produites par chaque famille de modèles.",
+      "noteEn": "Side-by-side 3D scene benchmarks evaluating every major model family."
+    },
+    {
+      "title": "Shipped & Paid / TrustMRR",
+      "url": "https://trustmrr.com",
+      "metric": "Revenus vérifiés",
+      "noteFr": "Classements publics de SaaS rentables vérifiés via Stripe et RevenueCat.",
+      "noteEn": "Public leaderboards of profitable SaaS products verified via Stripe and RevenueCat."
+    }
+  ],
+  "scienceSpotlight": {
+    "titleFr": "Éclairage scientifique & cyber (Fable 5.2 / Carbon)",
+    "titleEn": "Science & Cyber Spotlight (Fable 5.2 / Carbon)",
+    "subtitleFr": "Travaux récents documentés fin 2026 illustrant le bond en preuve formelle, matériel physique et cybersécurité.",
+    "subtitleEn": "Late-2026 milestones highlighting leaps in formal proofs, physical hardware, and security audits.",
+    "highlights": [
+      {
+        "titleFr": "Deux problèmes de trous noirs en Lean",
+        "titleEn": "Two black-hole problems formalized in Lean",
+        "model": "Claude Fable 5.2",
+        "detailFr": "Preuves formelles vérifiées mécaniquement en collaboration avec des astrophysiciens.",
+        "detailEn": "Machine-checked formal proofs completed alongside astrophysics researchers."
+      },
+      {
+        "titleFr": "Fermat en 30 h",
+        "titleEn": "Fermat formalization in 30h",
+        "model": "Claude Fable 5.2",
+        "detailFr": "Chaînage continu d'agents vérifiant chaque lemme intermédiaire sans régression.",
+        "detailEn": "Continuous agent loop validating every intermediate lemma with zero regressions."
+      },
+      {
+        "titleFr": "3 appareils électroniques fabriqués sans retouche",
+        "titleEn": "3 electronic devices fabricated with zero rework",
+        "model": "Gemini 4 Carbon",
+        "detailFr": "Routage PCB, boîtiers imprimés et firmware validés au premier passage.",
+        "detailEn": "PCB layout, printed enclosures, and firmware passed validation on the first spin."
+      },
+      {
+        "titleFr": "SEC-bench Pro 88,2 %",
+        "titleEn": "SEC-bench Pro 88.2%",
+        "model": "Gemini 4 Carbon",
+        "detailFr": "Audit automatisé de vulnérabilités reproductibles avec patch minimal vérifié.",
+        "detailEn": "Automated vulnerability reproduction and verified minimal security patching."
+      }
+    ]
+  }
+}

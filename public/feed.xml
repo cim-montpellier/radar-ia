@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI Creations Radar</title>
+    <link>./#/explore</link>
+    <description>Les meilleures créations, jeux vidéo, mondes 3D, recherches scientifiques et SaaS rentables bâtis avec l&apos;IA fin 2026.</description>
+    <language>fr</language>
+    <lastBuildDate>Thu, 31 Dec 2026 04:17:00 GMT</lastBuildDate>
+    <item>
+      <title>World of Oldcraft: The Broken Sky</title>
+      <link>https://github.com/witnesstodark/broken-sky</link>
+      <guid isPermaLink="false">01-world-of-oldcraft-broken-sky</guid>
+      <description>MMORPG complet assemblé sous Unreal Engine 5.9 avec pipeline Blender et Tripo. Architecture et prompts entièrement ouverts sur GitHub. (Multi-modèles · 96/100 · MMORPG · 49,5 Mrd tok)</description>
+      <category>games-action</category>
+      <author>witnesstodark</author>
+      <pubDate>Thu, 31 Dec 2026 04:10:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Exploring Manhattan in 3D</title>
+      <link>https://x.com/anmoltukrel/status/2135147978532737435</link>
+      <guid isPermaLink="false">02-exploring-manhattan-in-3d</guid>
+      <description>Manhattan navigable en 3D généré par plus de 100 agents parallèles. Inclut 670 stations Citi Bike et charge en moins de 20 secondes. (Claude Opus 5.6 · 96/100 · 670 stations · &lt;20s load)</description>
+      <category>worlds-3d</category>
+      <author>@anmoltukrel</author>
+      <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ruhrside — Ville natale 3D</title>
+      <link>https://ruhrside.com/</link>
+      <guid isPermaLink="false">04-ruhrside-ville-natale-3d</guid>
+      <description>Reconstruction fidèle d&apos;un quartier allemand à partir d&apos;OpenStreetMap. Monde ouvert fluide, gratuit et immédiatement jouable dans le navigateur. (Claude Opus 5.6 · 95/100 · Monde ouvert jouable)</description>
+      <category>worlds-3d</category>
+      <author>@felixrieseberg</author>
+      <pubDate>Wed, 30 Dec 2026 14:20:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A 7.7 MB Driving Game</title>
+      <link>https://x.com/LexnLin/status/2135779173344194869</link>
+      <guid isPermaLink="false">05-7-7-mb-driving-game</guid>
+      <description>Jeu de conduite rapide exploitant InstancedMesh pour rendre 41 000 plantes. Le tout tient dans un bundle web de seulement 7,7 Mo. (Claude Opus 5.6 · 94/100 · 7,7 Mo · 41K plantes)</description>
+      <category>racing-flight</category>
+      <author>@LexnLin</author>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Little Wing (Hendrix) — Tab note à note</title>
+      <link>https://gpt63-astra-cases.netlify.app/</link>
+      <guid isPermaLink="false">06-little-wing-hendrix-tab</guid>
+      <description>Transcription note à note et tablature synchronisée de Little Wing en un seul prompt. Démo virale dépassant 1,5 million de vues. (GPT-6.3 Astra · 94/100 · 1,5M vues · 1 prompt)</description>
+      <category>cinema-audio</category>
+      <author>@gakonst</author>
+      <pubDate>Tue, 29 Dec 2026 16:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Flying Racing Car &amp; 14 Skills Three.js</title>
+      <link>https://github.com/marginsystems/threejs-game-rendering</link>
+      <guid isPermaLink="false">07-flying-racing-car-threejs-skills</guid>
+      <description>Démo de course aérienne accompagnée de 14 skills réutilisables pour Claude Code. Couvre l&apos;éclairage, les shaders et le rendu WebGPU. (Claude Opus 5.6 · 93/100 · 14 skills open-source)</description>
+      <category>racing-flight</category>
+      <author>@marginsystems</author>
+      <pubDate>Tue, 29 Dec 2026 11:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Snowbody (Snowboard Webcam)</title>
+      <link>https://x.com/ClaudeDevs/status/2135482570972250416</link>
+      <guid isPermaLink="false">08-snowbody-snowboard-webcam</guid>
+      <description>Jeu de snowboard contrôlé par inclinaison du buste devant la webcam. Fonctionne directement en temps réel sans capteur externe. (Claude Opus 5.6 · 92/100 · Contrôle corporel live)</description>
+      <category>racing-flight</category>
+      <author>@maxleiter</author>
+      <pubDate>Mon, 28 Dec 2026 21:15:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Slopwater (Opus 5.6 &amp; Astra 6.3)</title>
+      <link>https://x.com/theo/status/2135100311656366451</link>
+      <guid isPermaLink="false">09-slopwater</guid>
+      <description>Monde d&apos;exploration nautique regroupant 26 monuments façonnés en quatre jours. Valide la synergie entre QA multi-agents et rendu WebGL2. (Claude Opus 5.6 · 92/100 · 26 merveilles · 4j build)</description>
+      <category>games-action</category>
+      <author>@theo</author>
+      <pubDate>Mon, 28 Dec 2026 17:40:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>3 Appareils Électroniques sans retouche PCB</title>
+      <link>https://anthropic.com/research/claude-electronics-design</link>
+      <guid isPermaLink="false">39-3-appareils-electroniques-sans-retouche-pcb</guid>
+      <description>Speakerphone USB-C, hub vocal et animal virtuel conçus, routés et fabriqués sans retouche électrique. (Claude Fable 5.2 · 96/100 · 69 % PCB Gym · 1er essai)</description>
+      <category>cad-hardware</category>
+      <author>Anthropic + Diode</author>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>antigravity-diagonal (Swarm Gemini 4)</title>
+      <link>https://github.com/CMZN-Consulting/antigravity-diagonal</link>
+      <guid isPermaLink="false">10-antigravity-diagonal-swarm</guid>
+      <description>Patron d&apos;essaim combinant Gemini 4 Neon, Hydrogen et Carbon dans Antigravity. Routage automatique entre raisonnement profond et exécution rapide. (Gemini 4 Neon · 91/100 · 3 modèles orchestrés)</description>
+      <category>dev-agents-cyber</category>
+      <author>CMZN-Consulting</author>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Arrakeen (Vers des sables multi)</title>
+      <link>https://x.com/deni_ersht/status/2136470370395791558</link>
+      <guid isPermaLink="false">11-arrakeen-sandworms-multi</guid>
+      <description>Jeu de survie multijoueur avec vers des sables et chat vocal intégré. Conçu en deux jours par un créateur débutant en programmation. (Claude Opus 5.6 · 91/100 · 2 jours · débutant)</description>
+      <category>games-action</category>
+      <author>@deni_ersht</author>
+      <pubDate>Mon, 28 Dec 2026 09:15:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fall Up (Racing Into the Sky)</title>
+      <link>https://x.com/mkeremturhan/status/2135870933550207080</link>
+      <guid isPermaLink="false">12-fall-up-racing-into-the-sky</guid>
+      <description>Course verticale sur circuits inversés avec ambiance sonore synthétisée dynamiquement. Prototypé et poli en cinq heures dans Three.js. (Claude Opus 5.6 · 90/100 · 5 h build · monde inversé)</description>
+      <category>racing-flight</category>
+      <author>@mkeremturhan</author>
+      <pubDate>Sun, 27 Dec 2026 20:10:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Deux problèmes de trous noirs en Lean</title>
+      <link>https://www.anthropic.com/</link>
+      <guid isPermaLink="false">40-deux-problemes-de-trous-noirs-en-lean</guid>
+      <description>Résolution formelle de deux problèmes ouverts de gravité quantique (Hawking-Page) en ~6 semaines. (Claude Fable 5.2 · 98/100 · Preuves vérifiées Lean)</description>
+      <category>science-physics</category>
+      <author>Anthropic</author>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek-V4.1-Flash-1214 (763B MIT)</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
+      <guid isPermaLink="false">13-deepseek-v4-1-flash-1214</guid>
+      <description>Modèle ouvert MoE 763B sous licence MIT taillé pour le code et le computer use. Atteint 83,3 % sur le benchmark OSWorld V2.1. (DeepSeek-V4.1-Flash · 90/100 · OSWorld V2.1 83,3 %)</description>
+      <category>dev-agents-cyber</category>
+      <author>DeepSeek AI</author>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>vramladder.com (Local 763B Guide)</title>
+      <link>https://vramladder.com/</link>
+      <guid isPermaLink="false">14-vramladder-local-763b</guid>
+      <description>Comparateur interactif de débits locaux pour faire tourner des modèles 763B sur VRAM hybride. Mesures communautaires vérifiées entre 13 et 85 tok/s. (DeepSeek-V4.1-Flash · 89/100 · 13–85 tok/s en local)</description>
+      <category>dev-agents-cyber</category>
+      <author>Communauté LocalLLaMA</author>
+      <pubDate>Sun, 27 Dec 2026 10:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Working Computer in Minecraft</title>
+      <link>https://x.com/jan_volad/status/2136599504665366537</link>
+      <guid isPermaLink="false">15-working-computer-in-minecraft</guid>
+      <description>Ordinateur fonctionnel de 9 millions de blocs généré par portes logiques. Exécute réellement Snake et Tetris à l&apos;intérieur du jeu. (Claude Opus 5.6 · 89/100 · 9M blocs · Snake/Tetris)</description>
+      <category>games-action</category>
+      <author>@jan_volad</author>
+      <pubDate>Sat, 26 Dec 2026 22:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Recreating San Francisco (69 agents)</title>
+      <link>https://x.com/asadbek/status/2135543819357819005</link>
+      <guid isPermaLink="false">16-recreating-san-francisco-69-agents</guid>
+      <description>Modélisation de 160 000 bâtiments de San Francisco coordonnée en moins de 24 h. Chaque quartier est raffiné par un essaim de 69 agents. (Claude Opus 5.6 · 89/100 · &lt;24 h · 160K bâtiments)</description>
+      <category>worlds-3d</category>
+      <author>@asadbek</author>
+      <pubDate>Sat, 26 Dec 2026 18:15:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Big-Wave Surfing WebGL2</title>
+      <link>https://x.com/Leo_Elory/status/2135137966590984366</link>
+      <guid isPermaLink="false">17-big-wave-surfing-webgl2</guid>
+      <description>Simulation de vagues géantes écrite en WebGL2 pur sans moteur tiers. Physique de glisse et écume synthétisées en une heure environ. (Claude Opus 5.6 · 89/100 · ~1 h · zéro moteur)</description>
+      <category>racing-flight</category>
+      <author>@Leo_Elory</author>
+      <pubDate>Sat, 26 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Dernier Théorème de Fermat (30 h Lean)</title>
+      <link>https://www.anthropic.com/</link>
+      <guid isPermaLink="false">41-dernier-theoreme-de-fermat-30-h-lean</guid>
+      <description>Formalisation complète en Lean en 30 heures grâce à un essaim d&apos;environ 1 000 agents Fable 5.2. (Claude Fable 5.2 · 95/100 · 30 h · 1 000 agents)</description>
+      <category>science-physics</category>
+      <author>Anthropic</author>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>1 MB Flight Simulator</title>
+      <link>https://x.com/vib3coded/status/2136805654270505278</link>
+      <guid isPermaLink="false">18-1-mb-flight-simulator</guid>
+      <description>Simulateur de vol tenant dans un seul fichier HTML de 1 Mo. Généré de bout en bout pour seulement 7,85 $ de consommation API. (Claude Opus 5.6 · 89/100 · 1 Mo · 7,85 $ API)</description>
+      <category>racing-flight</category>
+      <author>@vib3coded</author>
+      <pubDate>Sat, 26 Dec 2026 09:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Trollvei 84 (RallyBench)</title>
+      <link>https://x.com/matthewabides/status/2135357554809004311</link>
+      <guid isPermaLink="false">19-trollvei-84-rallybench</guid>
+      <description>Spéciale de rallye norvégienne avec pluie dynamique et reflets de niveau console. Sert désormais de benchmark visuel pour les jeux IA. (Claude Opus 5.6 · 89/100 · Rendu pluie console)</description>
+      <category>racing-flight</category>
+      <author>@matthewabides</author>
+      <pubDate>Fri, 25 Dec 2026 21:40:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nintendo Switch Flight Stick DIY</title>
+      <link>https://x.com/emmanuel_2m/status/2136780863543390259</link>
+      <guid isPermaLink="false">20-nintendo-switch-flight-stick-diy</guid>
+      <description>Manche de vol imprimable conçu avec son circuit PCB et son simulateur associé. Montre la continuité complète entre CAO et matériel réel. (Claude Opus 5.6 · 88/100 · 3D + PCB + simu vol)</description>
+      <category>cad-hardware</category>
+      <author>@emmanuel_2m</author>
+      <pubDate>Fri, 25 Dec 2026 16:10:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Interactive 3D Car Engine</title>
+      <link>https://x.com/christoph_roh/status/2135105809646551195</link>
+      <guid isPermaLink="false">21-interactive-3d-car-engine</guid>
+      <description>Moteur 6 cylindres interactif démontable pièce par pièce dans le navigateur. Assemblé en moins de dix minutes pour illustrer la cinématique. (Claude Opus 5.6 · 88/100 · &lt;10 min · démontable)</description>
+      <category>science-physics</category>
+      <author>@christoph_roh</author>
+      <pubDate>Fri, 25 Dec 2026 12:20:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Brinehallow (Action-RPG gothique)</title>
+      <link>https://github.com/JackChen-me/awesome-claude-opus-5.6-games</link>
+      <guid isPermaLink="false">46-brinehallow-action-rpg-gothique</guid>
+      <description>Action-RPG gothique isométrique façon Bloodborne répertorié dans le hub communautaire Opus 5.6. (Claude Opus 5.6 · 90/100 · 3 jours · 5 Mrd tokens)</description>
+      <category>games-action</category>
+      <author>Meng To</author>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PixelLab MCP (Assets Pixel Art)</title>
+      <link>https://x.com/PixelLabAI/status/2130026491023122894</link>
+      <guid isPermaLink="false">22-pixellab-mcp-assets</guid>
+      <description>Serveur MCP spécialisé pour produire des sprites animés et tilesets cohérents. Connecte directement Claude Code à un studio pixel art. (Claude Opus 5.6 · 88/100 · Sprites &amp; tiles cohérents)</description>
+      <category>dev-agents-cyber</category>
+      <author>PixelLabAI</author>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Testing Apps on Real Phones</title>
+      <link>https://x.com/RajmeetChandok/status/2122744206783565878</link>
+      <guid isPermaLink="false">23-testing-apps-on-real-phones</guid>
+      <description>Automatisation QA pilotant de vrais smartphones physiques depuis Claude Code. Détecte les régressions tactiles avant mise en boutique. (Claude Opus 5.6 · 88/100 · Tests sur vrais téléphones)</description>
+      <category>dev-agents-cyber</category>
+      <author>@RajmeetChandok</author>
+      <pubDate>Thu, 24 Dec 2026 15:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Aftershock (Destruction urbaine)</title>
+      <link>https://x.com/mattshumer_/status/2131474253505573013</link>
+      <guid isPermaLink="false">24-aftershock-urban-destruction</guid>
+      <description>Bac à sable sismique avec effondrement d&apos;immeubles calculé en temps réel. Généré avec Spawn et GPT-6.3 Astra sans pré-calcul. (GPT-6.3 Astra · 87/100 · Ville destructible live)</description>
+      <category>games-action</category>
+      <author>@mattshumer_</author>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fairwind Cyber (SEC-bench Pro 88,2 %)</title>
+      <link>https://deepmind.google/</link>
+      <guid isPermaLink="false">43-fairwind-cyber-sec-bench-pro-88-2</guid>
+      <description>Capacités avancées d&apos;audit défensif et remédiation automatisée de vulnérabilités (CWE-bench 71 %). (Gemini 4 Carbon · 92/100 · SEC-bench 88,2 %)</description>
+      <category>dev-agents-cyber</category>
+      <author>Google DeepMind</author>
+      <pubDate>Thu, 24 Dec 2026 10:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Designing a 3000-Part Cargo Plane</title>
+      <link>https://x.com/NavierAI/status/2135805136861843753</link>
+      <guid isPermaLink="false">25-3000-part-cargo-plane</guid>
+      <description>Avion-cargo paramétrique de plus de 3 000 pièces vérifié par simulation CFD. Illustre le couplage direct entre CAO industrielle et IA. (Claude Opus 5.6 · 87/100 · 3 000+ pièces simulées)</description>
+      <category>cad-hardware</category>
+      <author>@NavierAI</author>
+      <pubDate>Wed, 23 Dec 2026 19:45:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>72 Scènes Blender — Kimi K3.2 Flash</title>
+      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+      <guid isPermaLink="false">26-72-scenes-blender-kimi-k3-2-flash</guid>
+      <description>Série de 72 scènes Blender orchestrées par 10 sous-agents Kimi K3.2 Flash. Contexte de 1M tokens facturé seulement 0,30 $ le million. (Kimi K3.2 Flash · 87/100 · 0,30 $/M input · 1M ctx)</description>
+      <category>cinema-audio</category>
+      <author>Moonshot AI</author>
+      <pubDate>Wed, 23 Dec 2026 15:10:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Film 45s Kimi K3.1 Pro + YuE2</title>
+      <link>https://github.com/yihui-dev/awesome-kimi-k3-1-videos</link>
+      <guid isPermaLink="false">49-film-45s-kimi-k3-1-pro-yue2</guid>
+      <description>Film de lancement 45 s avec musique générée localement par YuE2 sur 4×RTX 3090. (Kimi K3.1 Pro · 87/100 · 1 prompt · musique locale)</description>
+      <category>cinema-audio</category>
+      <author>@superalesha</author>
+      <pubDate>Wed, 23 Dec 2026 13:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Testing a Marble Scooter (3D Print)</title>
+      <link>https://x.com/hariprasad_bg/status/2135636383675117954</link>
+      <guid isPermaLink="false">27-marble-scooter-3d-print</guid>
+      <description>Trottinette mécanique à billes simulée puis imprimée en FDM sans retouche. Prouve la fiabilité géométrique des modèles 3D générés. (Claude Opus 5.6 · 87/100 · Validé en simu &amp; imprimé)</description>
+      <category>cad-hardware</category>
+      <author>@hariprasad_bg</author>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 Bridge Challenge</title>
+      <link>https://x.com/oguzsai/status/2135159303791051030</link>
+      <guid isPermaLink="false">28-claude-opus-bridge-challenge</guid>
+      <description>Épreuve de résistance structurelle comparant les treillis dessinés par Opus 5.6. Le pont tient 80 tonnes, soit quatre fois le score de Sonnet. (Claude Opus 5.6 · 86/100 · 80 t supportées (4× Sonnet))</description>
+      <category>science-physics</category>
+      <author>@oguzsai</author>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mountain King (Boss open-source)</title>
+      <link>https://github.com/StarKnightt/mountain-king</link>
+      <guid isPermaLink="false">44-mountain-king-boss-open-source</guid>
+      <description>Combat de boss épique contre une montagne vivante qui s&apos;éveille, code et prompt entièrement ouverts. (Claude Opus 5.6 · 89/100 · Boss montagne open-source)</description>
+      <category>games-action</category>
+      <author>@prasenx</author>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Standing Rain (FPS fige-tempête)</title>
+      <link>https://x.com/RezAIT00/status/2135112945306857615</link>
+      <guid isPermaLink="false">29-standing-rain-fps</guid>
+      <description>FPS atmosphérique permettant de figer les gouttes de pluie en plein vol. L&apos;intégralité du prompt de construction est partagée publiquement. (Claude Opus 5.6 · 85/100 · Prompt complet publié)</description>
+      <category>games-action</category>
+      <author>@RezAIT00</author>
+      <pubDate>Tue, 22 Dec 2026 14:20:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Chocolate Cake — 13 Agents Blender</title>
+      <link>https://x.com/DhruvvSaroha/status/2135477256680333553</link>
+      <guid isPermaLink="false">30-chocolate-cake-13-agents-blender</guid>
+      <description>Rendu culinaire photoréaliste façonné par 13 agents spécialisés sous Blender. Shaders de glaçage et éclairage finalisés en 20 minutes. (Claude Opus 5.6 · 84/100 · 20 min · photoréaliste)</description>
+      <category>cinema-audio</category>
+      <author>@DhruvvSaroha</author>
+      <pubDate>Tue, 22 Dec 2026 09:15:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Paris 3D &amp; NYC Skyline (16 Agents)</title>
+      <link>https://x.com/RezAIT00/status/2132462759807795390</link>
+      <guid isPermaLink="false">31-paris-3d-nyc-skyline-deepseek</guid>
+      <description>Comparatif visuel entre 16 sous-agents open-weight DeepSeek et modèles fermés. Reconstruit les silhouettes de Paris et Manhattan avec fidélité. (DeepSeek-V4.1-Flash · 83/100 · 16 sous-agents vs fermés)</description>
+      <category>worlds-3d</category>
+      <author>@RezAIT00</author>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tiki Bay Theme Park (0,41 $ API)</title>
+      <link>https://x.com/stevibe/status/2132463675219091664</link>
+      <guid isPermaLink="false">32-tiki-bay-theme-park</guid>
+      <description>Parc d&apos;attractions tropical interactif créé avec un taux de cache de 99,8 %. Coût total d&apos;inférence API limité à 0,41 $ pour tout le projet. (DeepSeek-V4.1-Flash · 80/100 · 0,41 $ d&apos;API au total !)</description>
+      <category>games-action</category>
+      <author>@stevibe</author>
+      <pubDate>Mon, 21 Dec 2026 12:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Détection Wi-Fi ESP32 sans caméra</title>
+      <link>https://x.com/josegarciaor/status/2132056423597322548</link>
+      <guid isPermaLink="false">42-detection-wi-fi-esp32-sans-camera</guid>
+      <description>Détection des mouvements humains via les micro-variations d&apos;ondes Wi-Fi sur cartes ESP32. (GPT-6.3 Astra · 88/100 · Présence humaine sans optique)</description>
+      <category>science-physics</category>
+      <author>@josegarciaor</author>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Off the Page (Vancouver dessiné)</title>
+      <link>https://danluu.com/game/vancouver/</link>
+      <guid isPermaLink="false">45-off-the-page-vancouver-dessine</guid>
+      <description>Jeu de skate stylisé dans une reconstitution de Vancouver entièrement rendue au crayon papier. (Claude Opus 5.6 · 85/100 · Jouable navigateur)</description>
+      <category>racing-flight</category>
+      <author>@danluu</author>
+      <pubDate>Sun, 20 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

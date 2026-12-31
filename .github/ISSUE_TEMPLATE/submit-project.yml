@@ -1,0 +1,81 @@
+name: Proposer un projet IA
+description: Soumettre une création, jeu, monde 3D, recherche ou SaaS rentable bâti avec un modèle IA fin 2026.
+title: "[Soumission] "
+labels: ["submission", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci pour votre contribution à **AI Creations Radar** !
+        Seuls les projets dotés d'un lien public vérifiable (dépôt GitHub, démo jouable, site, article ou post d'origine) sont ajoutés à `scripts/config/manual-seeds.json`.
+
+  - type: input
+    id: project_title
+    attributes:
+      label: Titre du projet
+      placeholder: "Ex : Ruhrside — Reconstruction 3D WebGL"
+    validations:
+      required: true
+
+  - type: input
+    id: project_url
+    attributes:
+      label: URL publique (HTTPS uniquement)
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+
+  - type: input
+    id: creator
+    attributes:
+      label: Créateur / Handle
+      placeholder: "@pseudo ou nom du studio"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: primary_model
+    attributes:
+      label: Modèle IA principal
+      options:
+        - Claude Opus 5.6
+        - Claude Fable 5.2
+        - GPT-6.3 Astra
+        - Gemini 4 Neon
+        - Gemini 4 Carbon
+        - Kimi K3.2 Flash
+        - Kimi K3.1 Pro
+        - DeepSeek-V4.1-Flash
+        - Multi-modèles
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Catégorie
+      options:
+        - games-action
+        - racing-flight
+        - worlds-3d
+        - science-physics
+        - cad-hardware
+        - business-saas
+        - cinema-audio
+        - dev-agents-cyber
+    validations:
+      required: true
+
+  - type: input
+    id: metric
+    attributes:
+      label: Métrique vérifiable (optionnel)
+      placeholder: "Ex : 7,7 Mo HTML, 0,41 $ API, 12 K$ MRR"
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Résumé en 1 à 2 phrases
+      placeholder: "Ce que fait le projet et ce qui le rend remarquable."
+    validations:
+      required: true

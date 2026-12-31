@@ -1,0 +1,6 @@
+{
+  "name": "Atelier IA",
+  "description": "Répertoire éditorial statique de créations, démos et outils open-source IA, enrichi via GitHub Actions et hébergé sur GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
