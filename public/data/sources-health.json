@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-31T18:54:33.434Z",
+  "timezone": "Europe/Paris",
+  "scheduleLabel": "05h17 & 17h17 (Europe/Paris)",
+  "cron": "17 4,16 * * *",
+  "sources": [
+    {
+      "id": "github-awesome",
+      "name": "GitHub Awesome Lists",
+      "endpoint": "raw.githubusercontent.com + fxtwitter/oembed",
+      "status": "ok",
+      "itemsCount": 27,
+      "latencyMs": 717
+    },
+    {
+      "id": "github-search",
+      "name": "GitHub REST Search",
+      "endpoint": "api.github.com/search/repositories",
+      "status": "ok",
+      "itemsCount": 8,
+      "latencyMs": 575
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News Algolia",
+      "endpoint": "hn.algolia.com/api/v1/search_by_date",
+      "status": "cache",
+      "itemsCount": 0,
+      "latencyMs": 301
+    },
+    {
+      "id": "producthunt",
+      "name": "Product Hunt RSS",
+      "endpoint": "producthunt.com/feed",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 115
+    },
+    {
+      "id": "youtube-rss",
+      "name": "YouTube Atom RSS",
+      "endpoint": "youtube.com/feeds/videos.xml",
+      "status": "ok",
+      "itemsCount": 6,
+      "latencyMs": 121
+    },
+    {
+      "id": "itch-rss",
+      "name": "itch.io Tag RSS",
+      "endpoint": "itch.io/games/tag-{ai,claude,threejs,procedural}.xml",
+      "status": "ok",
+      "itemsCount": 8,
+      "latencyMs": 430
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky Author Feeds",
+      "endpoint": "public.api.bsky.app getAuthorFeed",
+      "status": "ok",
+      "itemsCount": 2,
+      "latencyMs": 1824
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Spaces & Models",
+      "endpoint": "huggingface.co/api/spaces & models",
+      "status": "ok",
+      "itemsCount": 8,
+      "latencyMs": 248
+    },
+    {
+      "id": "google-news-rss",
+      "name": "Google News RSS + Lobste.rs",
+      "endpoint": "news.google.com/rss (incl. site:reddit.com)",
+      "status": "ok",
+      "itemsCount": 9,
+      "latencyMs": 817
+    }
+  ],
+  "blockedExcluded": [
+    "reddit.com/.../.json & .rss",
+    "nitter.*",
+    "public.api.bsky.app searchPosts (403)",
+    "X API v2 (paid)",
+    "gemini-2.5-* / gemini-4-argon (deprecated)"
+  ]
+}

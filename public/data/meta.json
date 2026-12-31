@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-31T18:54:33.434Z",
+  "totalProjects": 80,
+  "modelsCount": 9,
+  "enrichmentMode": "deterministic",
+  "enrichmentModel": null,
+  "batchSize": 25,
+  "modelCascade": [
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite"
+  ],
+  "cron": "17 4,16 * * *",
+  "timezone": "Europe/Paris",
+  "scheduleLabel": "05h17 & 17h17 (Europe/Paris)",
+  "storageBranch": "data-store",
+  "validation": "zod-anti-regression-50pct",
+  "fallbackUsed": false
+}
